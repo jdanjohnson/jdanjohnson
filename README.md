@@ -1,15 +1,32 @@
-### Hello there 👋
+# hey, i'm ja'dan 👋
 
-#### A Creative Technologist by day ⚡ and a serial tinkerer by night 🌙
+Jamaican-born, Miami-based software engineer, entrepreneur & serial tinkerer.
 
-Serial Tinkerer & Connector of People; Building bridges between technology and humanity;
+I build software, companies, communities, and occasionally things that have no business existing.
 
-- 🛠️ I tinker with: `AI`, `NEW MEDIA`, `EVENTS`, `EXPERIENCES`
-- 🌍 I'm actively building and nurturing tech communities
-- 🔗 Connecting: developers, creators, innovators, and dreamers across the globe
-- 💡 Building: tools that matter, experiences that inspire, connections that last
-- 🚀 Currently working on: community platforms, developer tools, and creative tech solutions
-- 🎯 Passionate about: open source, hackathons, startups, AI and social impact
-- 💬 `ping` me about **creative technology**, **community building**, **innovative projects**, **collaboration opportunities**
+### Now
+
+- **Terminal AI** — Building and deploying AI agents and intelligent systems inside businesses.
+- **Miami Hack Week** — Co-founder of a community of builders, hackers, and creative minds.
+- Exploring AI, new media, creative coding, and human-computer interaction.
+
+### Previously
+
+- **Devpost** — Developer ecosystems and hackathons.
+- **Trippy Labs** — Creative projects at the intersection of art and technology.
+- **Upstream** — Community infrastructure and startups.
+- **Open Source Medical Supplies** — Building a global open-source community during a pandemic.
+
+### Projects & experiments
+
+- [HackFlow Lite](https://github.com/jdanjohnson/HackFlow-Lite-Hackathon-Manager) — Open-source hackathon registration infrastructure.
+
+### Things I'm tinkering with
+
+`AI Agents` `Creative Coding` `New Media` `Interactive Experiences` `Electronic Music`
 
 ---
+
+[Website](https://jadanj.com) · [Twitter](https://x.com/jdanjohnson)
+
+🇯🇲 → Miami
