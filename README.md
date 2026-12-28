@@ -1,6 +1,6 @@
 # hey, i'm ja'dan.
 
-self-taught engineer, entrepreneur, lifelong tinkerer.  
+Applied AI engineer, entrepreneur & lifelong tinkerer.  
 made in jamaica. based in miami.
 
 i like computers, interesting people, electronic music,
