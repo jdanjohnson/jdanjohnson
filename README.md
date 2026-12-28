@@ -1,32 +1,23 @@
-# hey, i'm ja'dan 👋
+# hey, i'm ja'dan.
 
-Jamaican-born, Miami-based software engineer, entrepreneur & serial tinkerer.
+self-taught engineer, entrepreneur, lifelong tinkerer.  
+made in jamaica. based in miami.
 
-I build software, companies, communities, and occasionally things that have no business existing.
+i like computers, interesting people, electronic music,
+and bringing seemingly unrelated things together.
 
-### Now
+currently building Terminal AI & Miami Hack Week.
 
-- **Terminal AI** — Building and deploying AI agents and intelligent systems inside businesses.
-- **Miami Hack Week** — Co-founder of a community of builders, hackers, and creative minds.
-- Exploring AI, new media, creative coding, and human-computer interaction.
+### ~ interested in ~
 
-### Previously
+- machines that think and act
+- computers as a creative medium
+- the internet as a place, not a product
+- new ways for humans to experience the world
+- bringing people together IRL
 
-- **Devpost** — Developer ecosystems and hackathons.
-- **Trippy Labs** — Creative projects at the intersection of art and technology.
-- **Upstream** — Community infrastructure and startups.
-- **Open Source Medical Supplies** — Building a global open-source community during a pandemic.
-
-### Projects & experiments
-
-- [HackFlow Lite](https://github.com/jdanjohnson/HackFlow-Lite-Hackathon-Manager) — Open-source hackathon registration infrastructure.
-
-### Things I'm tinkering with
-
-`AI Agents` `Creative Coding` `New Media` `Interactive Experiences` `Electronic Music`
+this is where my side quests live.
 
 ---
 
-[Website](https://jadanj.com) · [Twitter](https://x.com/jdanjohnson)
-
-🇯🇲 → Miami
+[web](https://jadanj.com) / [x](https://x.com/jdanjohnson)
